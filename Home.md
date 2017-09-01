@@ -29,4 +29,3 @@ DSC resources available:
 - [iSCSIInitiator](iSCSIInitiator)
 - [iSCSIServerTarget](iSCSIServerTarget)
 - [iSCSIVirtualDisk](iSCSIVirtualDisk)
-
