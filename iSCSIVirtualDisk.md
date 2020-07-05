@@ -1,18 +1,18 @@
-﻿# iSCSIVirtualDisk
+# iSCSIVirtualDisk
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Path** | Key | String | Specifies the path of the VHDX file that is associated with the iSCSI virtual disk. ||
-| **Ensure** | Write | String | Ensures that Virtual Disk is either Absent or Present. |Present, Absent|
-| **DiskType** | Write | String | Specifies the type of the VHDX. |Dynamic, Fixed, Differencing|
-| **SizeBytes** | Write | Uint64 | Specifies the size, in bytes, of the iSCSI virtual disk. ||
-| **BlockSizeBytes** | Write | Uint32 | Specifies the block size, in bytes, for the VHDX. ||
-| **LogicalSectorSizeBytes** | Write | UInt32 | Specifies the logical sector size, in bytes, for the VHDX. |512, 4096|
-| **PhysicalSectorSizeBytes** | Write | UInt32 | Specifies the physical sector size, in bytes, for the VHDX. |512, 4096|
-| **Description** | Write | String | Specifies the description for the iSCSI virtual disk. ||
-| **ParentPath** | Write | String | Specifies the parent virtual disk path if the VHDX is a differencing disk. ||
+| **Path** | Key | String | Specifies the path of the VHDX file that is associated with the iSCSI virtual disk. | |
+| **Ensure** | Write | String | Ensures that Virtual Disk is either Absent or Present. | Present, Absent |
+| **DiskType** | Write | String | Specifies the type of the VHDX. | Dynamic, Fixed, Differencing |
+| **SizeBytes** | Write | UInt64 | Specifies the size, in bytes, of the iSCSI virtual disk. | |
+| **BlockSizeBytes** | Write | UInt32 | Specifies the block size, in bytes, for the VHDX. | |
+| **LogicalSectorSizeBytes** | Write | UInt32 | Specifies the logical sector size, in bytes, for the VHDX. | 512, 4096 |
+| **PhysicalSectorSizeBytes** | Write | UInt32 | Specifies the physical sector size, in bytes, for the VHDX. | 512, 4096 |
+| **Description** | Write | String | Specifies the description for the iSCSI virtual disk. | |
+| **ParentPath** | Write | String | Specifies the parent virtual disk path if the VHDX is a differencing disk. | |
 
 ## Description
 
@@ -28,19 +28,12 @@ with the two Virtual Disks assigned. The iSCSI target will accept
 connections from cluster01.contoso.com, cluster02.contoso.com
 or cluster03.contoso.com.
 
-````powershell
-Configuration Example
+```powershell
+Configuration iSCSIServerTarget_ConfigureVirtualDisk_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module iSCSIDsc
 
-    Node $NodeName
+    Node localhost
     {
         WindowsFeature iSCSITargetServerInstall
         {
@@ -79,5 +72,5 @@ Configuration Example
         } # End of iSCSIServerTarget Resource
     } # End of Node
 } # End of Configuration
-````
+```
 

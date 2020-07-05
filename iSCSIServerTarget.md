@@ -1,14 +1,14 @@
-﻿# iSCSIServerTarget
+# iSCSIServerTarget
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **TargetName** | Key | String | Specifies the name of the iSCSI target. ||
-| **Ensure** | Write | String | Ensures that Server Target is either Absent or Present. |Present, Absent|
-| **InitiatorIds** | Required | String[] | Specifies the iSCSI initiator identifiers (IDs) to which the iSCSI target is assigned. ||
-| **Paths** | Required | String[] | Specifies the path of the virtual hard disk (VHD) files that are associated with the Server Target. ||
-| **iSNSServer** | Write | String | Specifies the name of an iSNS Server to register this Server Target with. ||
+| **TargetName** | Key | String | Specifies the name of the iSCSI target. | |
+| **Ensure** | Write | String | Ensures that Server Target is either Absent or Present. | Present, Absent |
+| **InitiatorIds** | Required | StringArray[] | Specifies the iSCSI initiator identifiers (IDs) to which the iSCSI target is assigned. | |
+| **Paths** | Required | StringArray[] | Specifies the path of the virtual hard disk (VHD) files that are associated with the Server Target. | |
+| **iSNSServer** | Write | String | Specifies the name of an iSNS Server to register this Server Target with. | |
 
 ## Description
 
@@ -24,19 +24,12 @@ with the two Virtual Disks assigned. The iSCSI target will accept
 connections from cluster01.contoso.com, cluster02.contoso.com
 or cluster03.contoso.com.
 
-````powershell
-Configuration Example
+```powershell
+Configuration iSCSIServerTarget_ConfigureServerTarget_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module iSCSIDsc
 
-    Node $NodeName
+    Node localhost
     {
         WindowsFeature iSCSITargetServerInstall
         {
@@ -75,5 +68,5 @@ Configuration Example
         } # End of iSCSIServerTarget Resource
     } # End of Node
 } # End of Configuration
-````
+```
 
