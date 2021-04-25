@@ -5,12 +5,12 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Path** | Key | String | Specifies the path of the VHDX file that is associated with the iSCSI virtual disk. | |
-| **Ensure** | Write | String | Ensures that Virtual Disk is either Absent or Present. | Present, Absent |
-| **DiskType** | Write | String | Specifies the type of the VHDX. | Dynamic, Fixed, Differencing |
+| **Ensure** | Write | String | Ensures that Virtual Disk is either Absent or Present. | `Present`, `Absent` |
+| **DiskType** | Write | String | Specifies the type of the VHDX. | `Dynamic`, `Fixed`, `Differencing` |
 | **SizeBytes** | Write | UInt64 | Specifies the size, in bytes, of the iSCSI virtual disk. | |
 | **BlockSizeBytes** | Write | UInt32 | Specifies the block size, in bytes, for the VHDX. | |
-| **LogicalSectorSizeBytes** | Write | UInt32 | Specifies the logical sector size, in bytes, for the VHDX. | 512, 4096 |
-| **PhysicalSectorSizeBytes** | Write | UInt32 | Specifies the physical sector size, in bytes, for the VHDX. | 512, 4096 |
+| **LogicalSectorSizeBytes** | Write | UInt32 | Specifies the logical sector size, in bytes, for the VHDX. | `512`, `4096` |
+| **PhysicalSectorSizeBytes** | Write | UInt32 | Specifies the physical sector size, in bytes, for the VHDX. | `512`, `4096` |
 | **Description** | Write | String | Specifies the description for the iSCSI virtual disk. | |
 | **ParentPath** | Write | String | Specifies the parent virtual disk path if the VHDX is a differencing disk. | |
 

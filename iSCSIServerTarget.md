@@ -5,7 +5,7 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **TargetName** | Key | String | Specifies the name of the iSCSI target. | |
-| **Ensure** | Write | String | Ensures that Server Target is either Absent or Present. | Present, Absent |
+| **Ensure** | Write | String | Ensures that Server Target is either Absent or Present. | `Present`, `Absent` |
 | **InitiatorIds** | Required | StringArray[] | Specifies the iSCSI initiator identifiers (IDs) to which the iSCSI target is assigned. | |
 | **Paths** | Required | StringArray[] | Specifies the path of the virtual hard disk (VHD) files that are associated with the Server Target. | |
 | **iSNSServer** | Write | String | Specifies the name of an iSNS Server to register this Server Target with. | |

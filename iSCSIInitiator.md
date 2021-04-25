@@ -6,11 +6,11 @@
 | --- | --- | --- | --- | --- |
 | **NodeAddress** | Key | String | Represents the IQN of the discovered target. | |
 | **TargetPortalAddress** | Required | String | Specifies the IP address or DNS name of the target portal. | |
-| **Ensure** | Write | String | Ensures that Target is Absent or Present. | Present, Absent |
+| **Ensure** | Write | String | Ensures that Target is Absent or Present. | `Present`, `Absent` |
 | **InitiatorPortalAddress** | Write | String | Specifies the IP address associated with the target portal. | |
 | **TargetPortalPortNumber** | Write | UInt16 | Specifies the TCP/IP port number for the target portal. | |
 | **InitiatorInstanceName** | Write | String | The name of the initiator instance that the iSCSI initiator service uses to send SendTargets requests to the target portal. | |
-| **AuthenticationType** | Write | String | Specifies the type of authentication to use when logging into the target. | None, OneWayCHAP, MutualCHAP |
+| **AuthenticationType** | Write | String | Specifies the type of authentication to use when logging into the target. | `None`, `OneWayCHAP`, `MutualCHAP` |
 | **ChapUsername** | Write | String | Specifies the user name to use when establishing a connection authenticated by using Mutual CHAP. | |
 | **ChapSecret** | Write | String | Specifies the CHAP secret to use when establishing a connection authenticated by using CHAP. | |
 | **IsDataDigest** | Write | Boolean | Enables data digest when the initiator logs into the target portal. | |

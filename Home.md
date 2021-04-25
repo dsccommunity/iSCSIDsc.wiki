@@ -1,6 +1,6 @@
 # Welcome to the iSCSIDsc wiki
 
-<sup>*iSCSIDsc v2.0.0-preview0003*</sup>
+<sup>*iSCSIDsc v2.0.0-preview0004*</sup>
 
 Here you will find all the information you need to make use of the iSCSIDsc
 DSC resources, including details of the resources that are available, current
